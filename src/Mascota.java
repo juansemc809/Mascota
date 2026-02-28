@@ -1,72 +1,49 @@
 public class Mascota {
-    private String Nombre;
-    private String Especie;
-    private int Edad;
-    private double Peso;
-    private boolean Vacuna;
 
-    public Mascota () {
+    private String nombre;
+    private String especie;
+    private int edad;
+    private double peso;
+    private boolean vacunado;
 
-    }
-    public Mascota(String nombre, String especie, int edad, double peso, boolean vacuna) {
-        Nombre = nombre;
-        Especie = especie;
-        Edad = edad;
-        Peso = peso;
-        Vacuna = vacuna = false;
-    }
-
-    public String getNombre() {
-        return Nombre;
+    // Constructor
+    public Mascota(String nombre, String especie, int edad, double peso) {
+        this.nombre = nombre;
+        this.especie = especie;
+        this.edad = edad;
+        this.peso = peso;
+        this.vacunado = false;
     }
 
-    public String getEspecie() {
-        return Especie;
+    //Vacunar
+    public void vacunar() {
+        vacunado = true;
+        System.out.println("La mascota ha sido vacunada.");
     }
 
-    public int getEdad() {
-        return Edad;
+    // Metodo alimentar
+    public void alimentar(double cantidad) {
+        if (cantidad > 0) {
+            peso += cantidad;
+            System.out.println("La mascota fue alimentada.");
+        } else {
+            System.out.println("No se permiten cantidades negativas.");
+        }
     }
 
-    public double getPeso() {
-        return Peso;
+    // Cumplir años
+    public void cumplirAnios() {
+        edad++;
+        System.out.println("La mascota ha cumplido un año.");
     }
 
-    public boolean isVacuna() {
-        return Vacuna;
+    // Mostrar información
+    public void mostrarInformacion() {
+        System.out.println("\n----- INFORMACIÓN DE LA MASCOTA -----");
+        System.out.println("Nombre: " + nombre);
+        System.out.println("Especie: " + especie);
+        System.out.println("Edad: " + edad);
+        System.out.println("Peso: " + peso);
+        System.out.println("Vacunado: " + vacunado);
     }
-
-    public void setNombre(String nombre) {
-        Nombre = nombre;
-    }
-
-    public void setEspecie(String especie) {
-        Especie = especie;
-    }
-
-    public void setEdad(int edad) {
-        Edad = edad;
-    }
-
-    public void setPeso(double peso) {
-        Peso = peso;
-    }
-
-    public void setVacuna(boolean vacuna) {
-        Vacuna = vacuna;
-    }
-
-    @Override
-    public String toString() {
-        return "Mascota{" +
-                "Nombre='" + Nombre + '\'' +
-                ", Especie='" + Especie + '\'' +
-                ", Edad=" + Edad +
-                ", Peso=" + Peso +
-                ", Vacuna=" + Vacuna +
-                '}';
-    }
-
 }
-
-
