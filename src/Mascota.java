@@ -32,7 +32,7 @@ public class Mascota {
     }
 
     // Cumplir años
-    public void cumplirAnios() {
+    public void cumplirAños() {
         edad++;
         System.out.println("La mascota ha cumplido un año.");
     }
@@ -45,5 +45,8 @@ public class Mascota {
         System.out.println("Edad: " + edad);
         System.out.println("Peso: " + peso);
         System.out.println("Vacunado: " + vacunado);
+    }
+
+    public String getnombre() {
     }
 }
